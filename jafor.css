@@ -1,0 +1,65 @@
+.navbar-brand img{
+    width: 50px;
+height: 40px;
+border-radius: 50px;
+}
+.carousel img{
+height: 300px;
+
+}
+.car img{
+    height: 100px;
+    
+}
+
+.card img {
+    transition: transform 0.4s ease;
+}
+
+/* Zoom image on hover */
+.card:hover img {
+    transform: scale(1.1);
+}
+
+/* Card hover lift */
+.card {
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+.cat img{
+    width: 100%;
+    height: 200px;
+
+}
+.cow video{
+
+}
+/* video zoom effect */
+.cow video {
+    transition: transform 0.4s ease;
+}
+
+/* Zoom video on hover */
+.cow:hover video {
+    transform: scale(1.1);
+}
+
+/* grid hover lift */
+.cow {
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cow:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+.big img{
+    
+    height: 120px;
+}
